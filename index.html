@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="yandex-verification" content="74f2c7f43f4ea5d0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Portal — игры Unity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>🎮 Game Portal</h1>
+      <p class="subtitle">Игры на Unity для ПК</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <input
+        id="search"
+        type="search"
+        placeholder="Поиск игры по названию..."
+        class="search-input"
+      >
+      <span id="counter" class="counter"></span>
+    </div>
+
+    <div id="games" class="games-grid"></div>
+
+    <p id="empty" class="empty hidden">Ничего не найдено 😕</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Game Portal. Все игры собраны на Unity.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
