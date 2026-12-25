@@ -2,11 +2,21 @@ const GAMES = [
   {
     id: 1,
     title: "Arcada",
-    description: "Данная игра - воплощение сложности и навыков, которые должен показать игрок. Играй, ставь рекорды и улучшай их!(это демо-версия игры, будут выходить обновления)",
+    description: "Игра на Unity.",
     version: "1.0",
     size: "15.3 MB",
     cover: "cover-arcada.png",
     downloadUrl: "https://github.com/maxkom253615-debug/game-Files/releases/download/v1.0/Arcada.zip"
+  },
+  {
+    id: 2,
+    title: "Новая игра",
+    description: "Находится в разработке. Скоро выйдет!",
+    version: "0.1",
+    size: "—",
+    cover: "",
+    badge: "Скоро",
+    downloadUrl: ""
   }
 ];
 
@@ -37,8 +47,12 @@ function renderGames(list) {
       ? '<img src="' + game.cover + '" alt="' + game.title + '">'
       : '🎮';
 
+    const badgeHtml = game.badge
+      ? '<span class="badge-soon">' + game.badge + '</span>'
+      : '';
+
     card.innerHTML =
-      '<div class="card-cover">' + coverHtml + '</div>' +
+      '<div class="card-cover">' + coverHtml + badgeHtml + '</div>' +
       '<div class="card-body">' +
         '<h2 class="card-title">' + game.title + '</h2>' +
         '<p class="card-desc">' + game.description + '</p>' +
