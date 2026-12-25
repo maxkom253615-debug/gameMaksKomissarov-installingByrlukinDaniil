@@ -2,7 +2,7 @@ const GAMES = [
   {
     id: 1,
     title: "Arcada",
-    description: "Игра на Unity.",
+    description: "Эта игра - воплощение сложности и азарта. Ставь свои рекорды и побивай их!.",
     version: "1.0",
     size: "15.3 MB",
     cover: "cover-arcada.png",
